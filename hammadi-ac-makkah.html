@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="الحمادي لخدمات التكييف – تركيب وصيانة وتنظيف مكيفات في مكة المكرمة">
+<title>الحمادي لخدمات التكييف – مكة المكرمة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* ── RESET & BASE ── */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Tajawal',sans-serif;background:#fff;color:#1e293b;line-height:1.7;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+
+/* ── VARIABLES ── */
+:root{
+  --navy:#0a1628;
+  --blue:#1a5fad;
+  --blue2:#2d7dd2;
+  --gold:#f0b429;
+  --green:#25d366;
+  --g50:#f8fafc;
+  --g100:#f1f5f9;
+  --g200:#e2e8f0;
+  --g400:#94a3b8;
+  --g600:#475569;
+  --r:16px;
+  --sh:0 4px 24px rgba(0,0,0,.08);
+  --sh2:0 12px 48px rgba(0,0,0,.14);
+}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;right:0;left:0;z-index:999;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--g200);
+  height:64px;display:flex;align-items:center;
+  padding:0 5%;justify-content:space-between;
+  transition:box-shadow .3s;
+}
+nav.scrolled{box-shadow:var(--sh)}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-icon{width:38px;height:38px;background:linear-gradient(135deg,var(--blue),var(--navy));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.logo-text{font-size:16px;font-weight:900;color:var(--navy);line-height:1.2}
+.logo-text span{display:block;font-size:11px;font-weight:400;color:var(--g400)}
+.nav-menu{display:flex;align-items:center;gap:24px;list-style:none}
+.nav-menu a{font-size:14px;font-weight:500;color:var(--g600);transition:color .2s}
+.nav-menu a:hover{color:var(--blue)}
+.nav-btn{background:var(--blue);color:#fff!important;padding:8px 18px;border-radius:50px;font-weight:700!important;font-size:13px!important;transition:background .2s,transform .2s!important}
+.nav-btn:hover{background:var(--navy)!important;transform:translateY(-1px)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;border:none;background:none}
+.hamburger span{display:block;width:22px;height:2px;background:var(--navy);border-radius:2px;transition:.3s}
+
+/* ── HERO ── */
+#hero{
+  min-height:100svh;
+  background:linear-gradient(150deg,var(--navy) 0%,#0f2a4a 55%,#1a3d6b 100%);
+  display:flex;align-items:center;padding:80px 5% 60px;
+  position:relative;overflow:hidden;
+}
+#hero::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 65% 55% at 15% 50%,rgba(26,95,173,.28) 0%,transparent 70%),
+             radial-gradient(ellipse 45% 40% at 85% 15%,rgba(240,180,41,.07) 0%,transparent 65%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;max-width:680px;width:100%}
+.badge{
+  display:inline-flex;align-items:center;gap:7px;
+  background:rgba(240,180,41,.14);border:1px solid rgba(240,180,41,.28);
+  color:var(--gold);padding:5px 15px;border-radius:50px;
+  font-size:13px;font-weight:700;margin-bottom:22px;
+  animation:fadeUp .5s ease both;
+}
+.hero-title{
+  font-size:clamp(38px,8vw,64px);font-weight:900;color:#fff;
+  line-height:1.2;margin-bottom:18px;
+  animation:fadeUp .5s ease .08s both;
+}
+.hero-title span{color:var(--gold)}
+.hero-desc{
+  font-size:clamp(15px,2.5vw,17px);color:rgba(255,255,255,.78);
+  margin-bottom:32px;line-height:1.85;
+  animation:fadeUp .5s ease .16s both;
+}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:44px;animation:fadeUp .5s ease .24s both}
+.btn-wa{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--green);color:#fff;padding:13px 26px;
+  border-radius:50px;font-weight:800;font-size:15px;
+  box-shadow:0 4px 20px rgba(37,211,102,.32);
+  transition:transform .2s,box-shadow .2s;
+}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(37,211,102,.44)}
+.btn-call{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.11);color:#fff;padding:13px 26px;
+  border-radius:50px;font-weight:800;font-size:15px;
+  border:1.5px solid rgba(255,255,255,.22);
+  transition:background .2s,transform .2s;
+}
+.btn-call:hover{background:rgba(255,255,255,.19);transform:translateY(-2px)}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:28px;
+  border-top:1px solid rgba(255,255,255,.12);padding-top:28px;
+  animation:fadeUp .5s ease .32s both;
+}
+.stat h3{font-size:28px;font-weight:900;color:var(--gold);line-height:1}
+.stat p{font-size:13px;color:rgba(255,255,255,.6);margin-top:4px}
+
+/* ── SECTION BASE ── */
+section{padding:80px 5%}
+.inner{max-width:1100px;margin:0 auto}
+.sec-tag{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(26,95,173,.08);color:var(--blue);
+  padding:4px 13px;border-radius:50px;
+  font-size:12px;font-weight:700;margin-bottom:12px;
+}
+.sec-title{font-size:clamp(24px,4vw,34px);font-weight:900;color:var(--navy);margin-bottom:10px;line-height:1.3}
+.sec-sub{font-size:15px;color:var(--g600);max-width:520px;line-height:1.8;margin-bottom:44px}
+
+/* ── SERVICES ── */
+#services{background:var(--g50)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.svc{
+  background:#fff;border-radius:var(--r);padding:28px 22px;
+  border:1px solid var(--g200);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;overflow:hidden;
+}
+.svc::after{
+  content:'';position:absolute;top:0;right:0;left:0;height:3px;
+  background:linear-gradient(90deg,var(--blue),var(--blue2));
+  transform:scaleX(0);transform-origin:right;transition:transform .3s;
+}
+.svc:hover{transform:translateY(-5px);box-shadow:var(--sh2);border-color:transparent}
+.svc:hover::after{transform:scaleX(1)}
+.svc-icon{
+  width:52px;height:52px;
+  background:linear-gradient(135deg,rgba(26,95,173,.1),rgba(45,125,210,.07));
+  border-radius:13px;display:flex;align-items:center;justify-content:center;
+  font-size:24px;margin-bottom:16px;
+}
+.svc h3{font-size:17px;font-weight:800;color:var(--navy);margin-bottom:8px}
+.svc p{font-size:13px;color:var(--g600);line-height:1.75}
+
+/* ── WHY ── */
+#why{background:#fff}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+.why-card{
+  display:flex;align-items:flex-start;gap:16px;
+  padding:24px;background:var(--g50);
+  border-radius:var(--r);border:1px solid var(--g200);
+  transition:box-shadow .2s,transform .2s;
+}
+.why-card:hover{box-shadow:var(--sh);transform:translateY(-3px)}
+.why-icon{
+  width:48px;height:48px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--blue),var(--blue2));
+  border-radius:12px;display:flex;align-items:center;justify-content:center;
+  font-size:22px;box-shadow:0 4px 12px rgba(26,95,173,.22);
+}
+.why-card h3{font-size:15px;font-weight:800;color:var(--navy);margin-bottom:5px}
+.why-card p{font-size:13px;color:var(--g600);line-height:1.7}
+
+/* ── TESTIMONIALS ── */
+#reviews{background:var(--g50)}
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.review{
+  background:#fff;border-radius:var(--r);padding:26px;
+  border:1px solid var(--g200);
+  box-shadow:0 2px 10px rgba(0,0,0,.04);
+  transition:transform .25s,box-shadow .25s;
+}
+.review:hover{transform:translateY(-4px);box-shadow:var(--sh2)}
+.stars{color:var(--gold);font-size:17px;margin-bottom:12px;letter-spacing:2px}
+.review-txt{font-size:14px;color:var(--g600);line-height:1.8;margin-bottom:18px;font-style:italic}
+.reviewer{
+  display:flex;align-items:center;gap:11px;
+  border-top:1px solid var(--g200);padding-top:14px;
+}
+.rev-av{
+  width:40px;height:40px;border-radius:50%;flex-shrink:0;
+  background:linear-gradient(135deg,var(--blue),var(--blue2));
+  display:flex;align-items:center;justify-content:center;font-size:18px;
+}
+.rev-name{font-size:14px;font-weight:800;color:var(--navy)}
+.rev-loc{font-size:12px;color:var(--g400);margin-top:2px}
+.verified{display:inline-flex;align-items:center;gap:3px;font-size:11px;color:#16a34a;font-weight:700;margin-top:3px}
+
+/* ── AREAS ── */
+#areas{background:var(--navy);padding:80px 5%}
+#areas .sec-tag{background:rgba(240,180,41,.14);color:var(--gold)}
+#areas .sec-title{color:#fff}
+#areas .sec-sub{color:rgba(255,255,255,.62)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;max-width:900px}
+.pill{
+  display:flex;align-items:center;gap:5px;
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);
+  color:rgba(255,255,255,.85);padding:9px 18px;border-radius:50px;
+  font-size:13px;font-weight:500;transition:background .2s;
+}
+.pill:hover{background:rgba(255,255,255,.13)}
+
+/* ── MAP ── */
+#map{background:var(--g50);padding:80px 5%}
+.map-box{
+  border-radius:var(--r);overflow:hidden;
+  box-shadow:var(--sh2);border:1px solid var(--g200);height:380px;
+  max-width:1100px;margin:0 auto;
+}
+.map-box iframe{width:100%;height:100%;border:none;display:block}
+
+/* ── CONTACT ── */
+#contact{background:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:1000px;margin:0 auto;align-items:start}
+.c-items{display:flex;flex-direction:column;gap:14px}
+.c-item{
+  display:flex;align-items:center;gap:14px;
+  padding:16px 20px;background:var(--g50);
+  border-radius:12px;border:1px solid var(--g200);
+}
+.c-icon{
+  width:42px;height:42px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--blue),var(--blue2));
+  border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:19px;
+}
+.c-item h4{font-size:12px;font-weight:600;color:var(--g400);margin-bottom:3px}
+.c-item p,.c-item a{font-size:15px;font-weight:700;color:var(--navy)}
+.c-item a:hover{color:var(--blue)}
+.c-cta{
+  background:linear-gradient(135deg,var(--navy),#1a3d6b);
+  border-radius:var(--r);padding:36px 28px;text-align:center;
+}
+.c-cta h3{font-size:22px;font-weight:900;color:#fff;margin-bottom:8px}
+.c-cta p{color:rgba(255,255,255,.62);font-size:14px;margin-bottom:26px;line-height:1.7}
+.c-cta .btn-wa,.c-cta .btn-call{display:flex;justify-content:center;margin-bottom:10px;font-size:15px;padding:13px 24px}
+
+/* ── FOOTER ── */
+footer{background:var(--navy);padding:32px 5%}
+.foot-inner{
+  max-width:1100px;margin:0 auto;
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;
+}
+.foot-logo{display:flex;align-items:center;gap:10px}
+.foot-logo-icon{width:34px;height:34px;background:rgba(255,255,255,.1);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:17px}
+.foot-logo-text{font-size:15px;font-weight:800;color:#fff}
+.foot-links{display:flex;gap:14px;flex-wrap:wrap}
+.foot-links a{color:rgba(255,255,255,.65);font-size:13px;transition:color .2s}
+.foot-links a:hover{color:#fff}
+.foot-copy{color:rgba(255,255,255,.32);font-size:12px;text-align:center;width:100%;padding-top:18px;border-top:1px solid rgba(255,255,255,.07)}
+
+/* ── FLOAT WA BUTTON ── */
+.float-wa{
+  position:fixed;bottom:22px;left:22px;z-index:998;
+  width:56px;height:56px;background:var(--green);
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 20px rgba(37,211,102,.45);
+  transition:transform .2s,box-shadow .2s;
+  animation:pulse 2.5s infinite;
+}
+.float-wa:hover{transform:scale(1.1);box-shadow:0 8px 30px rgba(37,211,102,.55)}
+@keyframes pulse{0%,100%{box-shadow:0 4px 20px rgba(37,211,102,.45)}50%{box-shadow:0 4px 32px rgba(37,211,102,.7)}}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .55s ease,transform .55s ease}
+.reveal.on{opacity:1;transform:translateY(0)}
+
+/* ── MOBILE ── */
+@media(max-width:768px){
+  .nav-menu{
+    display:none;flex-direction:column;position:fixed;
+    top:64px;right:0;left:0;background:#fff;
+    padding:20px 5%;border-bottom:1px solid var(--g200);
+    box-shadow:var(--sh2);gap:18px;
+  }
+  .nav-menu.open{display:flex}
+  .hamburger{display:flex}
+  .contact-grid{grid-template-columns:1fr}
+  section{padding:60px 4%}
+  #areas{padding:60px 4%}
+  #map{padding:60px 4%}
+  .hero-stats{gap:20px}
+  .foot-inner{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<!-- FLOATING WA -->
+<a href="https://wa.me/966537560920" class="float-wa" target="_blank" aria-label="واتساب">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#hero" class="logo">
+    <div class="logo-icon">❄️</div>
+    <div class="logo-text">الحمادي<span>لخدمات التكييف</span></div>
+  </a>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="#services">خدماتنا</a></li>
+    <li><a href="#why">لماذا نحن</a></li>
+    <li><a href="#reviews">آراء العملاء</a></li>
+    <li><a href="#areas">مناطق الخدمة</a></li>
+    <li><a href="#contact">تواصل معنا</a></li>
+    <li><a href="tel:+966537560920" class="nav-btn">📞 اتصل الآن</a></li>
+  </ul>
+  <button class="hamburger" id="ham" aria-label="قائمة" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="badge">⭐ الأول في مكة المكرمة</div>
+    <h1 class="hero-title">الحمادي<br>لخدمات <span>التكييف</span><br>والتبريد</h1>
+    <p class="hero-desc">متخصصين في صيانة وتركيب وتنظيف المكيفات بجودة عالية وخدمة سريعة في جميع أحياء مكة المكرمة. نوصلك الحل بأسرع وقت وأفضل سعر.</p>
+    <div class="hero-btns">
+      <a href="https://wa.me/966537560920" class="btn-wa" target="_blank">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        واتساب
+      </a>
+      <a href="tel:+966537560920" class="btn-call">📞 اتصل الآن</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><h3>+500</h3><p>عميل راضٍ</p></div>
+      <div class="stat"><h3>+7</h3><p>سنوات خبرة</p></div>
+      <div class="stat"><h3>24/7</h3><p>خدمة متواصلة</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="inner">
+    <div class="reveal"><div class="sec-tag">🛠️ ما نقدمه</div>
+    <h2 class="sec-title">خدماتنا</h2>
+    <p class="sec-sub">نقدم تشكيلة كاملة من خدمات التكييف والتبريد لضمان راحتك طوال السنة</p></div>
+    <div class="services-grid">
+      <div class="svc reveal"><div class="svc-icon">🧹</div><h3>تنظيف مكيفات</h3><p>تنظيف شامل وعميق للفلاتر والوحدات الداخلية والخارجية. نضمن هواء نقي وأداء أفضل وتوفير في الكهرباء.</p></div>
+      <div class="svc reveal"><div class="svc-icon">❄️</div><h3>تركيب مكيفات</h3><p>تركيب احترافي لجميع أنواع وماركات المكيفات بضمان الجودة والدقة في التنفيذ، سبليت أو شباك.</p></div>
+      <div class="svc reveal"><div class="svc-icon">💨</div><h3>تعبئة فريون</h3><p>نعبي الفريون بأفضل أنواع الغاز المعتمدة لإعادة المكيف لكامل كفاءته وأقصى قوة تبريد.</p></div>
+      <div class="svc reveal"><div class="svc-icon">🔧</div><h3>صيانة مكيفات</h3><p>صيانة دورية شاملة تضمن عمر أطول للمكيف وأداء ثابت طوال الموسم بأيدي فنيين محترفين.</p></div>
+      <div class="svc reveal"><div class="svc-icon">📦</div><h3>فك وتركيب مكيفات</h3><p>خدمة فك وإعادة تركيب المكيفات عند الانتقال أو التجديد بكل احترافية وأمان تام.</p></div>
+      <div class="svc reveal"><div class="svc-icon">🔍</div><h3>كشف تسرب الفريون</h3><p>فحص دقيق واكتشاف مواضع تسرب الفريون وإصلاحها فوراً قبل ما تتفاقم المشكلة.</p></div>
+      <div class="svc reveal"><div class="svc-icon">🌬️</div><h3>صيانة مكيفات سبليت</h3><p>متخصصين في صيانة جميع أعطال مكيفات السبليت بجميع ماركاتها وأحجامها.</p></div>
+      <div class="svc reveal"><div class="svc-icon">🪟</div><h3>صيانة مكيفات شباك</h3><p>إصلاح وصيانة مكيفات الشباك القديمة والحديثة وإعادتها لأقصى طاقة تبريد ممكنة.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="inner">
+    <div class="reveal"><div class="sec-tag">💡 ليش نحن؟</div>
+    <h2 class="sec-title">لماذا تختار الحمادي؟</h2>
+    <p class="sec-sub">مش بس كلام – أرقامنا وخبرتنا تتكلم عنا</p></div>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="why-icon">🏆</div><div><h3>خبرة أكثر من 7 سنوات</h3><p>سنوات من العمل في مجال التكييف تعني إننا شفنا كل أنواع الأعطال وعندنا الحل الصح دايماً.</p></div></div>
+      <div class="why-card reveal"><div class="why-icon">💰</div><div><h3>أسعار مناسبة وبدون مفاجآت</h3><p>نعطيك سعر واضح من البداية وبدون رسوم مخفية. جودة عالية بسعر يناسب الجميع.</p></div></div>
+      <div class="why-card reveal"><div class="why-icon">⚡</div><div><h3>سرعة في الوصول</h3><p>نفهم إن تعطل المكيف مو وقته، لذا نحرص على الوصول إليك في أسرع وقت ممكن.</p></div></div>
+      <div class="why-card reveal"><div class="why-icon">🤝</div><div><h3>خدمة موثوقة ومضمونة</h3><p>فنيين معتمدين وذوي خبرة. نضمن جودة الشغل ونلتزم بأعلى معايير الاحترافية.</p></div></div>
+      <div class="why-card reveal"><div class="why-icon">✅</div><div><h3>ضمان على الخدمة</h3><p>نقدم ضمان على جميع خدماتنا لأننا واثقين من جودة شغلنا ونقف وراء كل عمل نسويه.</p></div></div>
+      <div class="why-card reveal"><div class="why-icon">📍</div><div><h3>نغطي جميع أحياء مكة</h3><p>نخدم جميع أحياء ومناطق مكة المكرمة وضواحيها. أينما كنت، نوصلك الخدمة.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="inner">
+    <div class="reveal"><div class="sec-tag">⭐ آراء العملاء</div>
+    <h2 class="sec-title">وش قالوا عنا؟</h2>
+    <p class="sec-sub">كلام عملائنا يقول أكثر من أي إعلان – اقرأ تجاربهم بنفسك</p></div>
+    <div class="reviews-grid">
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p class="review-txt">"والله خدمة ممتازة! المكيف كان واقف من أسبوعين وما لقيت أحد يجي بسرعة. الحمادي وصل خلال ساعة وصلح المشكلة من أول شوفة. أسعارهم معقولة وما فيه أي مفاجآت."</p>
+        <div class="reviewer"><div class="rev-av">👨</div><div><div class="rev-name">أبو فيصل العتيبي</div><div class="rev-loc">📍 حي العزيزية</div><div class="verified">✓ عميل موثق</div></div></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p class="review-txt">"نظفت عندهم ٣ مكيفات وشحنت فريون واحد. الفني شاطر ونظيف في شغله، ما خلّى وساخة. المكيفات الحين تبرد أحسن بكثير والكهربا نزلت. جزاهم الله خير!"</p>
+        <div class="reviewer"><div class="rev-av">👩</div><div><div class="rev-name">أم خالد الزهراني</div><div class="rev-loc">📍 حي النسيم</div><div class="verified">✓ عميل موثق</div></div></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p class="review-txt">"ركبت عندهم مكيف سبليت جديد وما أحسن من شغلهم. التركيب كان دقيق واحترافي. الضمان اللي أعطوني زادني ثقة. أنصح فيهم بقوة لأي واحد يدور فني تكييف موثوق."</p>
+        <div class="reviewer"><div class="rev-av">👨</div><div><div class="rev-name">محمد الغامدي</div><div class="rev-loc">📍 حي الشوقية</div><div class="verified">✓ عميل موثق</div></div></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p class="review-txt">"اتصلت بهم الساعة ١٠ بالليل لأن المكيف قطع في الحر، وما توقعت يجوا بسرعة! الفني وصل خلال ٤٥ دقيقة وصلح العطل. هذي هي الخدمة اللي نبيها."</p>
+        <div class="reviewer"><div class="rev-av">👨</div><div><div class="rev-name">سعد القرشي</div><div class="rev-loc">📍 حي الزاهر</div><div class="verified">✓ عميل موثق</div></div></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p class="review-txt">"انتقلنا لبيت جديد وكنا محتاجين نفك ونركب ٥ مكيفات. الحمادي تعامل معنا باحترافية عالية وخلصوا الشغل في نفس اليوم. ما ضاع لنا شي وكل شي شتغل زين!"</p>
+        <div class="reviewer"><div class="rev-av">👩</div><div><div class="rev-name">أم عبدالله الحربي</div><div class="rev-loc">📍 حي الهجلة</div><div class="verified">✓ عميل موثق</div></div></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p class="review-txt">"عندي مكيف شباك قديم وكل الفنيين قالوا استبدله. الحمادي جاء وصلحه بسعر بسيط والحين يشتغل زي الجديد. أمانة نادرة في زمن اليوم!"</p>
+        <div class="reviewer"><div class="rev-av">👨</div><div><div class="rev-name">عبدالرحمن المالكي</div><div class="rev-loc">📍 حي المسفلة</div><div class="verified">✓ عميل موثق</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS -->
+<section id="areas">
+  <div class="inner">
+    <div class="reveal"><div class="sec-tag">📍 مناطق الخدمة</div>
+    <h2 class="sec-title">نخدم جميع أحياء مكة المكرمة</h2>
+    <p class="sec-sub">سواء كنت في وسط المدينة أو الأطراف، نوصلك الخدمة بسرعة وبدون تأخير</p></div>
+    <div class="pills reveal">
+      <div class="pill">📍 العزيزية</div><div class="pill">📍 الشوقية</div>
+      <div class="pill">📍 النسيم</div><div class="pill">📍 الزاهر</div>
+      <div class="pill">📍 العتيبية</div><div class="pill">📍 الحجون</div>
+      <div class="pill">📍 أجياد</div><div class="pill">📍 الكعكية</div>
+      <div class="pill">📍 المسفلة</div><div class="pill">📍 الهجلة</div>
+      <div class="pill">📍 الرصيفة</div><div class="pill">📍 وادي جليل</div>
+      <div class="pill">📍 الحفائر</div><div class="pill">📍 العوالي</div>
+      <div class="pill">📍 الشرائع</div><div class="pill">📍 التنعيم</div>
+      <div class="pill">📍 جرهم</div><div class="pill">📍 وجميع الأحياء ✓</div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section id="map">
+  <div style="max-width:1100px;margin:0 auto">
+    <div class="reveal"><div class="sec-tag">🗺️ موقعنا</div>
+    <h2 class="sec-title">موقعنا على خرائط قوقل</h2>
+    <p class="sec-sub">نتمركز في مكة المكرمة ونغطي جميع أحياءها وضواحيها</p></div>
+    <div class="map-box reveal">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d238144.35937603538!2d39.70642999999999!3d21.38910405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15c21b4ced818775%3A0xf8e8d0fd5e8e1e2a!2sMecca%20Saudi%20Arabia!5e0!3m2!1sar!2ssa!4v1700000000000" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="inner">
+    <div class="reveal"><div class="sec-tag">📞 تواصل معنا</div>
+    <h2 class="sec-title">نحن هنا لخدمتك</h2>
+    <p class="sec-sub">تواصل معنا الآن وسنرد عليك في أقرب وقت ممكن</p></div>
+    <div class="contact-grid">
+      <div class="c-items reveal">
+        <div class="c-item"><div class="c-icon">📞</div><div><h4>رقم الهاتف</h4><a href="tel:+966537560920">+966 53 756 0920</a></div></div>
+        <div class="c-item"><div class="c-icon">💬</div><div><h4>واتساب</h4><a href="https://wa.me/966537560920" target="_blank">راسلنا على واتساب</a></div></div>
+        <div class="c-item"><div class="c-icon">📍</div><div><h4>المنطقة</h4><p>مكة المكرمة وجميع أحياءها</p></div></div>
+        <div class="c-item"><div class="c-icon">🕐</div><div><h4>ساعات العمل</h4><p>السبت – الخميس: 7ص – 11م</p></div></div>
+      </div>
+      <div class="c-cta reveal">
+        <h3>احجز خدمتك الآن</h3>
+        <p>تواصل معنا مباشرة وسنرسل لك الفني في أقرب وقت ممكن بأفضل الأسعار</p>
+        <a href="https://wa.me/966537560920" class="btn-wa" target="_blank">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          واتساب – تواصل الآن
+        </a>
+        <a href="tel:+966537560920" class="btn-call">📞 اتصل بنا مباشرة</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-inner">
+    <div class="foot-logo">
+      <div class="foot-logo-icon">❄️</div>
+      <div class="foot-logo-text">الحمادي لخدمات التكييف</div>
+    </div>
+    <div class="foot-links">
+      <a href="tel:+966537560920">📞 +966 53 756 0920</a>
+      <a href="https://wa.me/966537560920" target="_blank">💬 واتساب</a>
+      <a href="#services">الخدمات</a>
+      <a href="#contact">تواصل معنا</a>
+    </div>
+    <div class="foot-copy">© 2025 الحمادي لخدمات التكييف – جميع الحقوق محفوظة | مكة المكرمة، المملكة العربية السعودية</div>
+  </div>
+</footer>
+
+<script>
+// Nav scroll shadow
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').classList.toggle('scrolled',scrollY>10)
+},{ passive:true })
+
+// Mobile nav
+function toggleNav(){
+  document.getElementById('navMenu').classList.toggle('open')
+}
+document.querySelectorAll('.nav-menu a').forEach(a=>{
+  a.addEventListener('click',()=>document.getElementById('navMenu').classList.remove('open'))
+})
+
+// Scroll reveal
+const io=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}
+  })
+},{threshold:0.1})
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el))
+</script>
+</body>
+</html>
